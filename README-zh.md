@@ -1,8 +1,8 @@
-# README (ZH)
+# README (简体中文)
 
-This page is a short Chinese summary.
+本页面是简体中文摘要。
 
-See:
+查看：
 
 - [Home-zh](Home-zh)
 - [Installation-zh](Installation-zh)

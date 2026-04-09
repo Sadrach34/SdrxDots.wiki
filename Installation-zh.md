@@ -1,6 +1,6 @@
-# Installation (ZH)
+# 安装 (简体中文)
 
-## Basic install
+## 基本安装
 
 ```bash
 git clone https://github.com/Sadrach34/SdrxDots.git
@@ -8,18 +8,18 @@ cd SdrxDots
 bash install.sh --install
 ```
 
-## Profiles
+## 配置档
 
 ```bash
 bash install.sh --install --sddm --grub --laptop --animations --gamer --programmer
 bash install.sh --install --no-animations --no-gamer --programmer
 ```
 
-## Update
+## 更新
 
 ```bash
 bash install.sh --update
 Sdrx
 ```
 
-Flags: `--sddm`, `--grub`, `--laptop`, `--animations`, `--gamer`, `--programmer`, and `--no-*`.
+标志：`--sddm`, `--grub`, `--laptop`, `--animations`, `--gamer`, `--programmer` 和 `--no-*` 变体。

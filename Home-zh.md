@@ -1,15 +1,15 @@
 # SdrxDots
 
-Mianxiang Arch Linux richang shiyong de Hyprland + Quickshell + Waybar peizhi.
+面向 Arch Linux 日常使用的 Hyprland + Quickshell + Waybar 配置。
 
-## Neirong
+## 内容
 
-- Hyprland jianwei yu jiaoben
-- Quickshell mianban/zujian yu peizhi chuangkou
-- Waybar jicheng
-- install.sh peizhi dang: laptop, gamer, programmer
+- Hyprland 快捷键和脚本
+- Quickshell 面板/组件和配置窗口
+- Waybar 集成
+- install.sh 配置档：笔记本、游戏、开发者
 
-## Kuaisu kaishi
+## 快速开始
 
 ```bash
 git clone https://github.com/Sadrach34/SdrxDots.git
@@ -17,4 +17,4 @@ cd SdrxDots
 bash install.sh --install
 ```
 
-Xiayibu: [Installation-zh](Installation-zh)
+下一步：[Installation-zh](Installation-zh)
