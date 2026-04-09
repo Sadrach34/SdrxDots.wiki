@@ -1,9 +1,9 @@
-# Wallpapers (RU)
+# Обои (Русский)
 
-SdrxDots delaet upor na statichnye oboi dlya sovmestimosti.
+SdrxDots делает упор на статические обои для совместимости.
 
-Supported: `.jpg` `.jpeg` `.png` `.webp` `.bmp` `.tiff` `.pnm` `.tga` `.farbfeld`
+Поддерживаемые: `.jpg` `.jpeg` `.png` `.webp` `.bmp` `.tiff` `.pnm` `.tga` `.farbfeld`
 
-Excluded: `.gif` `.mp4` `.mkv` `.mov` `.webm` `.avi`
+Исключённые: `.gif` `.mp4` `.mkv` `.mov` `.webm` `.avi`
 
-Wallpaper backend: awww.
+Бэкенд обоев: awww.

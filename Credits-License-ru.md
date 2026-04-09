@@ -1,12 +1,12 @@
-# Credits-License (RU)
+# Благодарности и Лицензия (Русский)
 
-Maintainer: [sadrach34](https://github.com/Sadrach34)
+Мейнтейнер: [sadrach34](https://github.com/Sadrach34)
 
-References:
+Ссылки и источники вдохновения:
 
-- JaKooLit (Hyprland structure/scripts)
-- ambxst (Quickshell aesthetics)
-- liixini / Skewed (app selector design)
-- Xinoxi (modern clock component)
+- JaKooLit (структура и скрипты Hyprland)
+- ambxst (эстетика Quickshell)
+- liixini / Skewed (дизайн селектора приложений)
+- Xinoxi (компонент современных часов)
 
-License: GNU GPL v3.0. See LICENSE in main repository.
+Лицензия: GNU GPL v3.0. См. файл LICENSE в основном репозитории.

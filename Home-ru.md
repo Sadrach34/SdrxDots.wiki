@@ -1,15 +1,15 @@
 # SdrxDots
 
-Ezhednevnaya konfiguratsiya Hyprland + Quickshell + Waybar dlya Arch Linux.
+Ежедневная конфигурация Hyprland + Quickshell + Waybar для Arch Linux.
 
-## Chto vnutri
+## Что внутри
 
-- Skripty i bindy Hyprland
-- Paneli/vidzhety Quickshell i okno nastroek
-- Integratsiya Waybar
-- Profili install.sh: laptop, gamer, programmer
+- Скрипты и привязки клавиш Hyprland
+- Панели/виджеты Quickshell и окно настроек
+- Интеграция Waybar
+- Профили install.sh: ноутбук, геймер, программист
 
-## Bystryy start
+## Быстрый старт
 
 ```bash
 git clone https://github.com/Sadrach34/SdrxDots.git
@@ -17,4 +17,4 @@ cd SdrxDots
 bash install.sh --install
 ```
 
-Dalee: [Installation-ru](Installation-ru)
+Далее: [Installation-ru](Installation-ru)

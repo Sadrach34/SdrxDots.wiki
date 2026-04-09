@@ -1,8 +1,8 @@
-# README (RU)
+# README (Русский)
 
-This page is a short Russian summary.
+Эта страница содержит краткое резюме проекта на русском языке.
 
-See:
+См.:
 
 - [Home-ru](Home-ru)
 - [Installation-ru](Installation-ru)

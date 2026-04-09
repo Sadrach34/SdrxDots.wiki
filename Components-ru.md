@@ -1,7 +1,7 @@
-# Components (RU)
+# Компоненты (Русский)
 
-- Hyprland: bindy, pravila monitorov, skripty zapuska
-- Quickshell: launcher, dashboard, wallpaper picker, config panel
-- Waybar: moduli i integratsiya s quickshell
-- Zsh: aliases i helper command Sdrx
-- install.sh: modulnaya ustanovka/obnovlenie
+- Hyprland: привязки клавиш, правила мониторов, скрипты запуска
+- Quickshell: запускатель, панель, выбор обоев, панель конфигурации
+- Waybar: модули и интеграция с Quickshell
+- Zsh: псевдонимы и вспомогательная команда Sdrx
+- install.sh: модульная установка/обновление
