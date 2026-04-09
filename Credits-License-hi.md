@@ -1,12 +1,12 @@
-# Credits-License (HI)
+# क्रेडिट और लाइसेंस (हिंदी)
 
-Maintainer: [sadrach34](https://github.com/Sadrach34)
+रखरखाव करने वाले: [sadrach34](https://github.com/Sadrach34)
 
-References:
+संदर्भ:
 
-- JaKooLit (Hyprland structure/scripts)
-- ambxst (Quickshell aesthetics)
-- liixini / Skewed (app selector design)
-- Xinoxi (modern clock component)
+- JaKooLit (Hyprland संरचना/स्क्रिप्ट्स)
+- ambxst (Quickshell सौंदर्यशास्त्र)
+- liixini / Skewed (ऐप चयनकर्ता डिज़ाइन)
+- Xinoxi (आधुनिक घड़ी घटक)
 
-License: GNU GPL v3.0. Main repo me LICENSE dekhen.
+लाइसेंस: GNU GPL v3.0. मुख्य भंडार में LICENSE देखें।

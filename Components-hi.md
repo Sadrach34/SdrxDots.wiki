@@ -1,7 +1,7 @@
-# Components (HI)
+# घटक (हिंदी)
 
-- Hyprland: keybinds, monitor rules, startup scripts
-- Quickshell: launcher, dashboard, wallpaper picker, config panel
-- Waybar: modules aur quickshell integration
-- Zsh: aliases aur helper command Sdrx
-- install.sh: module-based install/update flow
+- Hyprland: कीबाइंड्स, मॉनिटर नियम, स्टार्टअप स्क्रिप्ट्स
+- Quickshell: लॉंचर, डैशबोर्ड, वॉलपेपर पिकर, कॉन्फिग पैनल
+- Waybar: मॉड्यूल्स और Quickshell एकीकरण
+- Zsh: एलियास और सहायक आदेश Sdrx
+- install.sh: मॉड्यूल-आधारित स्थापना/अपडेट प्रवाह

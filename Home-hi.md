@@ -1,15 +1,15 @@
 # SdrxDots
 
-Arch Linux par Hyprland + Quickshell + Waybar ka daily-use setup.
+Arch Linux पर Hyprland + Quickshell + Waybar का दैनिक उपयोग सेटअप।
 
-## Isme kya hai
+## इसमें क्या है
 
-- Hyprland keybinds aur scripts
-- Quickshell panels/widgets aur config window
-- Waybar integration
-- install.sh profiles: laptop, gamer, programmer
+- Hyprland कीबाइंड्स और स्क्रिप्ट्स
+- Quickshell पैनल्स/विजेट्स और कॉन्फिग विंडो
+- Waybar एकीकरण
+- install.sh प्रोफाइल्स: लैपटॉप, गेमर, प्रोग्रामर
 
-## Shuruaat
+## शुरुआत करें
 
 ```bash
 git clone https://github.com/Sadrach34/SdrxDots.git
@@ -17,4 +17,4 @@ cd SdrxDots
 bash install.sh --install
 ```
 
-Aage: [Installation-hi](Installation-hi)
+आगे: [Installation-hi](Installation-hi)

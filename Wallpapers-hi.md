@@ -1,9 +1,9 @@
-# Wallpapers (HI)
+# वॉलपेपर्स (हिंदी)
 
-SdrxDots compatibility ke liye static wallpapers par focus karta hai.
+SdrxDots संगतता के लिए स्थिर वॉलपेपर्स पर ध्यान केंद्रित करता है।
 
-Supported: `.jpg` `.jpeg` `.png` `.webp` `.bmp` `.tiff` `.pnm` `.tga` `.farbfeld`
+समर्थित: `.jpg` `.jpeg` `.png` `.webp` `.bmp` `.tiff` `.pnm` `.tga` `.farbfeld`
 
-Excluded: `.gif` `.mp4` `.mkv` `.mov` `.webm` `.avi`
+बहिष्कृत: `.gif` `.mp4` `.mkv` `.mov` `.webm` `.avi`
 
-Wallpaper backend: awww.
+वॉलपेपर बैकएंड: awww।

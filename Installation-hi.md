@@ -1,6 +1,6 @@
-# Installation (HI)
+# स्थापना (हिंदी)
 
-## Basic install
+## बुनियादी इंस्टॉल करें
 
 ```bash
 git clone https://github.com/Sadrach34/SdrxDots.git
@@ -8,18 +8,18 @@ cd SdrxDots
 bash install.sh --install
 ```
 
-## Profiles
+## प्रोफाइल्स
 
 ```bash
 bash install.sh --install --sddm --grub --laptop --animations --gamer --programmer
 bash install.sh --install --no-animations --no-gamer --programmer
 ```
 
-## Update
+## अपडेट करें
 
 ```bash
 bash install.sh --update
 Sdrx
 ```
 
-Flags: `--sddm`, `--grub`, `--laptop`, `--animations`, `--gamer`, `--programmer`, aur `--no-*` variants.
+फ्लैग्स: `--sddm`, `--grub`, `--laptop`, `--animations`, `--gamer`, `--programmer`, और `--no-*` विकल्प।

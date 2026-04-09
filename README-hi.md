@@ -1,8 +1,8 @@
-# README (HI)
+# README (हिंदी)
 
-Yeh page Hindi me short summary deta hai.
+यह पृष्ठ हिंदी में संक्षिप्त सारांश देता है।
 
-See:
+देखें:
 
 - [Home-hi](Home-hi)
 - [Installation-hi](Installation-hi)
