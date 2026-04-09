@@ -3,6 +3,7 @@
 This page is a short Russian summary.
 
 See:
+
 - [Home-ru](Home-ru)
 - [Installation-ru](Installation-ru)
 - [Components-ru](Components-ru)

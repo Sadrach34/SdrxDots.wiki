@@ -1,4 +1,5 @@
 ## Home
+
 - [Home](Home)
 - [Home-en](Home-en)
 - [Home-es](Home-es)
@@ -7,6 +8,7 @@
 - [Home-ru](Home-ru)
 
 ## Installation
+
 - [Installation-en](Installation-en)
 - [Installation-es](Installation-es)
 - [Installation-hi](Installation-hi)
@@ -14,6 +16,7 @@
 - [Installation-ru](Installation-ru)
 
 ## Components
+
 - [Components-en](Components-en)
 - [Components-es](Components-es)
 - [Components-hi](Components-hi)
@@ -21,6 +24,7 @@
 - [Components-ru](Components-ru)
 
 ## Wallpapers
+
 - [Wallpapers-en](Wallpapers-en)
 - [Wallpapers-es](Wallpapers-es)
 - [Wallpapers-hi](Wallpapers-hi)
@@ -28,6 +32,7 @@
 - [Wallpapers-ru](Wallpapers-ru)
 
 ## Credits & License
+
 - [Credits-License-en](Credits-License-en)
 - [Credits-License-es](Credits-License-es)
 - [Credits-License-hi](Credits-License-hi)
@@ -35,6 +40,7 @@
 - [Credits-License-ru](Credits-License-ru)
 
 ## README
+
 - [README-en](README-en)
 - [README-es](README-es)
 - [README-hi](README-hi)

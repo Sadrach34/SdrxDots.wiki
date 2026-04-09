@@ -3,6 +3,7 @@
 English is the default wiki language.
 
 ## Languages
+
 - [Home-en](Home-en)
 - [Home-es](Home-es)
 - [Home-hi](Home-hi)
@@ -10,6 +11,7 @@ English is the default wiki language.
 - [Home-ru](Home-ru)
 
 ## Quick Links
+
 - [Installation-en](Installation-en)
 - [Components-en](Components-en)
 - [Wallpapers-en](Wallpapers-en)
